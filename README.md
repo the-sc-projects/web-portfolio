@@ -2,7 +2,7 @@
 
 Personal portfolio of a BSc (Hons) Computing student at Bath Spa University, working towards roles in AI and machine learning, software engineering, cloud and data.
 
-**Live site:** https://Serat08.github.io
+**Live site:**(https://serat08.github.io/project/)
 
 ## Folder structure
 
