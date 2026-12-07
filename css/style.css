@@ -89,8 +89,8 @@ nav ul a:focus-visible{outline:2px solid var(--cyan)}
 .route small{display:block;font-size:13px;color:var(--soft);margin-top:4px}
 .route .to{text-align:right}.route .to small{white-space:nowrap}
 .route svg{width:64px;height:24px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;font-size:13px;color:var(--soft)}
-.facts b{display:block;font-size:16px;color:var(--ink);white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px;font-size:13px;color:var(--soft)}
+.facts b{display:block;font-size:14.5px;color:var(--ink);white-space:nowrap}
 .stub{border-left:2px dashed var(--line);padding:22px 14px;display:flex;flex-direction:column;justify-content:space-between;background:#0d0e15;font-size:13px;color:var(--soft)}
 .stub b{display:block;font-family:"Chakra Petch",sans-serif;font-style:italic;font-size:24px;color:var(--ink)}
 .chk,.flag{background:repeating-conic-gradient(#f2f4f8 0 25%,#08080d 0 50%) 0 0/14px 14px}
