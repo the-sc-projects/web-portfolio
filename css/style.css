@@ -223,3 +223,13 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);text-align:ce
 .m-cl{border-top-color:var(--blue)}.m-cl .mtag{color:#6f97ff}
 .sub2{font-size:22px;margin:0 0 14px;color:var(--ink)}
 @media(max-width:600px){.steps{grid-template-columns:repeat(5,minmax(0,1fr))}.steps li{font-size:11px}}
+
+/* ---------- Phone navigation: one scrollable row ---------- */
+@media(max-width:600px){
+  nav .wrap{flex-direction:column;align-items:stretch;gap:2px;padding:8px 16px 6px}
+  .logo{font-size:17px}
+  nav ul{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -16px;padding:0 10px}
+  nav ul::-webkit-scrollbar{display:none}
+  nav ul a{white-space:nowrap;padding:8px 10px}
+  html{scroll-padding-top:96px}
+}
