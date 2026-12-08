@@ -6,7 +6,7 @@ Personal portfolio of a BSc (Hons) Computing student at Bath Spa University, wor
 ## Folder structure
 
 ```
-Serat08.github.io/
+the-sc-projects.github.io/
 ├── index.html        Page content and structure
 ├── css/
 │   └── style.css     Styling: colours, fonts, layout and neon effects
