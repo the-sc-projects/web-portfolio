@@ -6,13 +6,13 @@ Personal portfolio of a BSc (Hons) Computing student at Bath Spa University, wor
 ## Folder structure
 
 ```
-the-sc-projects.github.io/
+web-portfolio/
 ├── index.html        Page content and structure
 ├── css/
 │   └── style.css     Styling: colours, fonts, layout and neon effects
 ├── js/
 │   └── main.js       Module table and animated speed streaks
-├── assets/
+├── asset/
 │   ├── favicon.svg   Browser tab icon
 │   └── cv.pdf        CV (add before publishing)
 └── README.md         Project documentation
